@@ -1,5 +1,5 @@
 # Orbital Archipelago - Watch an Economy Think
-# 🏆 [MLH] Best use of Solana
+## 🏆 [MLH] Best use of Solana
 
 ## Description
 Orbital Archipelago is a small economy in space that runs itself. Three planets orbit a sun, and about 105 AI agent aliens live on them: colonists, traders and governments. Each planet has its own currency. The aliens buy, sell, ship goods between planets. Every trade is recorded on the Solana blockchain.
